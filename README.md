@@ -7,6 +7,8 @@ Backend developer in Prague. I build APIs, admin panels and integrations with No
 ### Projects
 
 - [llm-agent-gateway](https://github.com/RuslanZotsenko22/llm-agent-gateway): NestJS API for an AI agent with several LLM providers, automatic failover and tool calling
+- [rag-eval-api](https://github.com/RuslanZotsenko22/rag-eval-api): Python and FastAPI service that answers questions from documents with citations, and measures search quality in CI
+- [order-intake-service](https://github.com/RuslanZotsenko22/order-intake-service): NestJS service that processes order webhooks reliably with PostgreSQL and BullMQ
 - [RRPBackend](https://github.com/RuslanZotsenko22/RRPBackend): REST API with JWT auth and image uploads for a renovation company site
 - [beauty-bot](https://github.com/RuslanZotsenko22/beauty-bot): Telegram bot for salon bookings
 
